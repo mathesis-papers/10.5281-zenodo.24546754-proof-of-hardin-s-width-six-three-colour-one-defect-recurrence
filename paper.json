@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24546754",
     "current_version": 4,
     "doi": "10.5281/zenodo.24546755",
+    "kind": "note",
     "lean_source": {
       "revision": "9849c0d81bfe0a953a10ad37400f5b1b61f028b5",
       "url": "https://github.com/the-omega-institute/trureturing/blob/9849c0d81bfe0a953a10ad37400f5b1b61f028b5/D5/S3/StatisticalMechanics/Potts/CrossedStripDefectsWide/HardinA229532Strip.lean"
@@ -55,10 +56,12 @@
     "title": "Proof of Hardin's width-six three-colour one-defect recurrence",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-26T01:35:47.659532354Z",
         "revision": "4",
-        "version": 4
+        "version": 4,
+        "version_label": null
       }
     ],
     "work": "hardin229532-one-defect-recurrence"
