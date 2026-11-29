@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "hardin229532-one-defect-recurrence",
-  "version": 4,
-  "repository_url": "https://github.com/mathesis-papers/hardin229532-one-defect-recurrence",
-  "site_url": "https://papers.trureturing.org/hardin229532-one-defect-recurrence/",
   "doi": "10.5281/zenodo.24546755",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/hardin229532-one-defect-recurrence",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/hardin229532-one-defect-recurrence/",
   "slides": [],
-  "visualizations": []
+  "version": 4,
+  "visualizations": [],
+  "work": "hardin229532-one-defect-recurrence"
 }
